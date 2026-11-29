@@ -262,8 +262,8 @@ mark {
 
 /* A small loop under each section heading */
 .h2::after {
-  content: ""; display: block; width: 120px; height: 16px; margin-top: 14px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 34'%3E%3Cpath d='M4 26 H110 C136 26 146 6 132 4 C118 2 118 26 148 26 H256' fill='none' stroke='%231E5B46' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat left center / contain;
+  content: ""; display: block; width: 64px; height: 18px; margin-top: 14px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 34'%3E%3Cpath d='M4 26 H40 C66 26 76 6 62 4 C48 2 48 26 78 26 H116' fill='none' stroke='%231E5B46' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat left center / contain;
 }
 
 /* Why not AI: the offer card stands out */
