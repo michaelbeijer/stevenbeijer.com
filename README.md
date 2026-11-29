@@ -11,12 +11,14 @@ Website for Steven A.J. Beijer – "in the loop translations". Plain HTML, no bu
 - `style.css` – all styling, shared by both pages; colours are set once at the top
 - `images/steven.jpg` – portrait in the About section
 - `favicon.svg` – browser-tab icon
+- `fonts/` – self-hosted Spectral (text) and Public Sans (menu, buttons, small labels), both under the SIL Open Font License; no Google Fonts requests
 - `CNAME` – tells GitHub Pages to serve the site on stevenbeijer.com (do not delete)
 
 ## Common edits
 
 - Text: edit it directly in `index.html` or `examples.html`.
 - New example: copy one `<article class="example">…</article>` block in `examples.html` and change the text.
-- Accent colour: change `--accent` at the top of `style.css` (design alternatives: `#0F7C7A`, `#2F5BEA`, `#C8902A`), and the `#E2553A` in the inline SVGs.
+- Accent colour: change `--pen` (and `--pen-dark` for hover) at the top of `style.css`. The logo line takes its colour from the stylesheet; `favicon.svg` has its own copy of the colour.
+- Translation examples (homepage hero and `examples.html`) use `<s>` for the word-for-word version and `<mark>` for the good English.
 - Email address: search for `stevenajbeijer@gmail.com` – it appears in several buttons and in the structured data on all three pages.
 - After changing `style.css`, raise the number in `style.css?v=…` in `index.html`, `examples.html` and `nl/index.html`, so visitors' browsers load the new styles instead of an old cached copy.

@@ -12,10 +12,8 @@
   <meta property="og:url" content="https://stevenbeijer.com/examples.html">
   <meta property="og:image" content="https://stevenbeijer.com/images/steven.jpg">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="preload" href="fonts/spectral-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
 
@@ -23,14 +21,14 @@
   <nav class="wrap" aria-label="Main">
     <a class="logo" href="./" aria-label="in the loop translations, home">
       <span class="logo-name">in the loop</span>
-      <svg width="124" height="16" viewBox="0 0 260 34" aria-hidden="true"><path d="M2 26 H110 C136 26 146 6 132 4 C118 2 118 26 148 26 H258" fill="none" stroke="#E2553A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span class="logo-sub">TRANSLATIONS</span>
+      <svg width="124" height="16" viewBox="0 0 260 34" aria-hidden="true"><path d="M2 26 H110 C136 26 146 6 132 4 C118 2 118 26 148 26 H258" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="logo-sub">translations</span>
     </a>
     <div class="menu">
       <a href="./">Home</a>
       <a href="examples.html" aria-current="page">Examples</a>
       <a class="lang" href="nl/" hreflang="nl" lang="nl" aria-label="Nederlands">NL</a>
-      <a class="btn btn-dark btn-small" href="mailto:stevenajbeijer@gmail.com?subject=Quote%20request">Request a quote</a>
+      <a class="btn" href="mailto:stevenajbeijer@gmail.com?subject=Quote%20request">Request a quote</a>
     </div>
   </nav>
 </header>
@@ -38,139 +36,140 @@
 <main>
 
 <section class="wrap page-intro">
-  <p class="eyebrow">Examples</p>
-  <h1>Dutch and English look alike. <span class="accent">That's the trap.</span></h1>
+  <h1>Dutch and English look alike. <span>That’s the trap.</span></h1>
   <p class="lead">A word-for-word reading gets surprisingly far, until it doesn't. Below are a few cases where context and convention matter more than the dictionary.</p>
 </section>
 
-<section class="wrap examples">
+<ol class="wrap examples">
 
-  <article class="example">
-    <span class="tag">False friends</span>
-    <p class="source">“Eventuele vragen kunt u per e-mail stellen.”</p>
-    <div class="versions">
-      <p class="literal"><b>Word for word:</b> <s>Eventual questions can be asked by email.</s></p>
-      <p class="good"><b>In context:</b> If you have any questions, feel free to email us.</p>
+  <li class="example">
+    <p class="kind">False friends</p>
+    <div class="proof">
+      <p lang="nl"><span class="nl">“Eventuele vragen kunt u per e-mail stellen.”</span></p>
+      <p><span class="label">Word for word</span><span class="literal"><s>Eventual questions can be asked by email.</s></span></p>
+      <p><span class="label">In context</span><span class="good"><mark>If you have any questions, feel free to email us.</mark></span></p>
+      <p class="note">“Eventueel” means possible or if necessary, never eventual.</p>
     </div>
-    <p class="note">“Eventueel” means possible or if necessary, never eventual.</p>
-  </article>
+  </li>
 
-  <article class="example">
-    <span class="tag">False friends</span>
-    <p class="source">“Bekijk de actuele cijfers.”</p>
-    <div class="versions">
-      <p class="literal"><b>Word for word:</b> <s>View the actual figures.</s></p>
-      <p class="good"><b>In context:</b> View the latest figures.</p>
+  <li class="example">
+    <p class="kind">False friends</p>
+    <div class="proof">
+      <p lang="nl"><span class="nl">“Bekijk de actuele cijfers.”</span></p>
+      <p><span class="label">Word for word</span><span class="literal"><s>View the actual figures.</s></span></p>
+      <p><span class="label">In context</span><span class="good"><mark>View the latest figures.</mark></span></p>
+      <p class="note">“Actueel” means current. “Actual” suggests the other figures were wrong.</p>
     </div>
-    <p class="note">“Actueel” means current. “Actual” suggests the other figures were wrong.</p>
-  </article>
+  </li>
 
-  <article class="example">
-    <span class="tag">Idioms</span>
-    <p class="source">“Nu komt de aap uit de mouw.”</p>
-    <div class="versions">
-      <p class="literal"><b>Word for word:</b> <s>Now the monkey comes out of the sleeve.</s></p>
-      <p class="good"><b>In context:</b> So that's what this is really about.</p>
+  <li class="example">
+    <p class="kind">Idioms</p>
+    <div class="proof">
+      <p lang="nl"><span class="nl">“Nu komt de aap uit de mouw.”</span></p>
+      <p><span class="label">Word for word</span><span class="literal"><s>Now the monkey comes out of the sleeve.</s></span></p>
+      <p><span class="label">In context</span><span class="good"><mark>So that's what this is really about.</mark></span></p>
+      <p class="note">The picture is vivid in Dutch and meaningless in English. The point has to survive, not the monkey.</p>
     </div>
-    <p class="note">The picture is vivid in Dutch and meaningless in English. The point has to survive, not the monkey.</p>
-  </article>
+  </li>
 
-  <article class="example">
-    <span class="tag">Idioms</span>
-    <p class="source">“Onze klanten zijn niet van gisteren.”</p>
-    <div class="versions">
-      <p class="literal"><b>Word for word:</b> <s>Our customers are not from yesterday.</s></p>
-      <p class="good"><b>In context:</b> Our customers weren't born yesterday.</p>
+  <li class="example">
+    <p class="kind">Idioms</p>
+    <div class="proof">
+      <p lang="nl"><span class="nl">“Onze klanten zijn niet van gisteren.”</span></p>
+      <p><span class="label">Word for word</span><span class="literal"><s>Our customers are not from yesterday.</s></span></p>
+      <p><span class="label">In context</span><span class="good"><mark>Our customers weren't born yesterday.</mark></span></p>
+      <p class="note">English has the same idea in a slightly different shape. Finding the match is the job.</p>
     </div>
-    <p class="note">English has the same idea in a slightly different shape. Finding the match is the job.</p>
-  </article>
+  </li>
 
-  <article class="example">
-    <span class="tag">Context</span>
-    <p class="source">“De schepen keurde het plan goed.”</p>
-    <div class="versions">
-      <p class="literal"><b>Word for word:</b> <s>The ships approved the plan.</s></p>
-      <p class="good"><b>In context:</b> The alderman approved the plan.</p>
+  <li class="example">
+    <p class="kind">Context</p>
+    <div class="proof">
+      <p lang="nl"><span class="nl">“De schepen keurde het plan goed.”</span></p>
+      <p><span class="label">Word for word</span><span class="literal"><s>The ships approved the plan.</s></span></p>
+      <p><span class="label">In context</span><span class="good"><mark>The alderman approved the plan.</mark></span></p>
+      <p class="note">In Flemish local government a “schepen” is an alderman. In a harbour report, “schepen” really are ships.</p>
     </div>
-    <p class="note">In Flemish local government a “schepen” is an alderman. In a harbour report, “schepen” really are ships.</p>
-  </article>
+  </li>
 
-  <article class="example">
-    <span class="tag">Official names</span>
-    <p class="source">“Het wetsvoorstel ligt bij de Tweede Kamer.”</p>
-    <div class="versions">
-      <p class="literal"><b>Word for word:</b> <s>The bill is with the Second Chamber.</s></p>
-      <p class="good"><b>In context:</b> The bill is before the House of Representatives.</p>
+  <li class="example">
+    <p class="kind">Official names</p>
+    <div class="proof">
+      <p lang="nl"><span class="nl">“Het wetsvoorstel ligt bij de Tweede Kamer.”</span></p>
+      <p><span class="label">Word for word</span><span class="literal"><s>The bill is with the Second Chamber.</s></span></p>
+      <p><span class="label">In context</span><span class="good"><mark>The bill is before the House of Representatives.</mark></span></p>
+      <p class="note">Institutions have established English names. Using the wrong one looks careless to anyone who knows.</p>
     </div>
-    <p class="note">Institutions have established English names. Using the wrong one looks careless to anyone who knows.</p>
-  </article>
+  </li>
 
-  <article class="example">
-    <span class="tag">Numbers</span>
-    <p class="source">“De staatsschuld bedraagt 1 biljoen euro.”</p>
-    <div class="versions">
-      <p class="literal"><b>Word for word:</b> <s>The national debt amounts to 1 billion euros.</s></p>
-      <p class="good"><b>In context:</b> The national debt amounts to €1 trillion.</p>
+  <li class="example">
+    <p class="kind">Numbers</p>
+    <div class="proof">
+      <p lang="nl"><span class="nl">“De staatsschuld bedraagt 1 biljoen euro.”</span></p>
+      <p><span class="label">Word for word</span><span class="literal"><s>The national debt amounts to 1 billion euros.</s></span></p>
+      <p><span class="label">In context</span><span class="good"><mark>The national debt amounts to €1 trillion.</mark></span></p>
+      <p class="note">A Dutch “biljoen” is a million million. One letter, a factor of a thousand.</p>
     </div>
-    <p class="note">A Dutch “biljoen” is a million million. One letter, a factor of a thousand.</p>
-  </article>
+  </li>
 
-  <article class="example">
-    <span class="tag">Dates and formats</span>
-    <p class="source">“Inschrijven kan tot 09/10, kosten € 1.250,50.”</p>
-    <div class="versions">
-      <p class="literal"><b>Copied as is:</b> <s>Register by 09/10, fee € 1.250,50.</s></p>
-      <p class="good"><b>In context:</b> Register by 9 October. The fee is €1,250.50.</p>
+  <li class="example">
+    <p class="kind">Dates and formats</p>
+    <div class="proof">
+      <p lang="nl"><span class="nl">“Inschrijven kan tot 09/10, kosten € 1.250,50.”</span></p>
+      <p><span class="label">Copied as is</span><span class="literal"><s>Register by 09/10, fee € 1.250,50.</s></span></p>
+      <p><span class="label">In context</span><span class="good"><mark>Register by 9 October. The fee is €1,250.50.</mark></span></p>
+      <p class="note">An American reader sees September 10, and any English reader sees a price with the separators the wrong way round.</p>
     </div>
-    <p class="note">An American reader sees September 10, and any English reader sees a price with the separators the wrong way round.</p>
-  </article>
+  </li>
 
-  <article class="example">
-    <span class="tag">Public sector</span>
-    <p class="source">“U ontvangt binnen acht weken een beschikking.”</p>
-    <div class="versions">
-      <p class="literal"><b>Word for word:</b> <s>You will receive a disposition within eight weeks.</s></p>
-      <p class="good"><b>In context:</b> You will receive our decision within eight weeks.</p>
+  <li class="example">
+    <p class="kind">Public sector</p>
+    <div class="proof">
+      <p lang="nl"><span class="nl">“U ontvangt binnen acht weken een beschikking.”</span></p>
+      <p><span class="label">Word for word</span><span class="literal"><s>You will receive a disposition within eight weeks.</s></span></p>
+      <p><span class="label">In context</span><span class="good"><mark>You will receive our decision within eight weeks.</mark></span></p>
+      <p class="note">A “beschikking” is a formal decision by a public body. In everyday English, a “disposition” is someone's temperament.</p>
     </div>
-    <p class="note">A “beschikking” is a formal decision by a public body. In everyday English, a “disposition” is someone's temperament.</p>
-  </article>
+  </li>
 
-  <article class="example">
-    <span class="tag">Museums</span>
-    <p class="source">“Het doek werd later aan alle vier de zijden ingekort.”</p>
-    <div class="versions">
-      <p class="literal"><b>Word for word:</b> <s>The cloth was later shortened on all four sides.</s></p>
-      <p class="good"><b>In context:</b> The canvas was later cut down on all four sides.</p>
+  <li class="example">
+    <p class="kind">Museums</p>
+    <div class="proof">
+      <p lang="nl"><span class="nl">“Het doek werd later aan alle vier de zijden ingekort.”</span></p>
+      <p><span class="label">Word for word</span><span class="literal"><s>The cloth was later shortened on all four sides.</s></span></p>
+      <p><span class="label">In context</span><span class="good"><mark>The canvas was later cut down on all four sides.</mark></span></p>
+      <p class="note">On a museum label a “doek” is a canvas, and paintings are “cut down”, not shortened. Visitors notice when a label doesn't sound like a museum.</p>
     </div>
-    <p class="note">On a museum label a “doek” is a canvas, and paintings are “cut down”, not shortened. Visitors notice when a label doesn't sound like a museum.</p>
-  </article>
+  </li>
 
-  <article class="example">
-    <span class="tag">Culture</span>
-    <p class="source">“Het was een gezellige avond.”</p>
-    <div class="versions">
-      <p class="literal"><b>Word for word:</b> <s>It was a cosy evening.</s></p>
-      <p class="good"><b>In context:</b> We had a lovely evening together.</p>
+  <li class="example">
+    <p class="kind">Culture</p>
+    <div class="proof">
+      <p lang="nl"><span class="nl">“Het was een gezellige avond.”</span></p>
+      <p><span class="label">Word for word</span><span class="literal"><s>It was a cosy evening.</s></span></p>
+      <p><span class="label">In context</span><span class="good"><mark>We had a lovely evening together.</mark></span></p>
+      <p class="note">“Gezellig” can be cosy, fun, sociable or warm, depending on who's talking and where. No single word covers it.</p>
     </div>
-    <p class="note">“Gezellig” can be cosy, fun, sociable or warm, depending on who's talking and where. No single word covers it.</p>
-  </article>
+  </li>
 
-</section>
+</ol>
 
-<section class="dark">
-  <div class="wrap cta">
-    <h2 class="h2 h2-big">Got a text full of traps like these?</h2>
-    <p>Send it over. Every one of them gets a human decision.</p>
-    <a class="btn btn-light btn-large" href="mailto:stevenajbeijer@gmail.com?subject=Quote%20request">Request a quote</a>
-    <p class="email-plain">Or copy my address: <span class="email-text">stevenajbeijer@gmail.com</span></p>
+<div class="band">
+<section class="wrap cta">
+  <h2 class="h2">Got a text full of traps like these?</h2>
+  <p>Send it over. Every one of them gets a human decision.</p>
+  <div class="actions">
+    <a class="btn" href="mailto:stevenajbeijer@gmail.com?subject=Quote%20request">Request a quote</a>
+    <span class="small">or copy my address: <span class="email-text">stevenajbeijer@gmail.com</span></span>
   </div>
 </section>
+</div>
 
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <span>© <span id="y">2026</span> Steven A.J. Beijer · in the loop translations · Made by a human, after all</span>
+    <span>© <span id="y">2026</span> Steven A.J. Beijer, in the loop translations. Made by a human, after all.</span>
     <a href="https://www.proz.com/profile/104658">ProZ.com profile</a>
   </div>
 </footer>
