@@ -198,3 +198,173 @@ main > .band > .cta { padding-top: 80px; padding-bottom: 80px; }
   main > .page-intro { padding-top: 40px; }
   main > .band > .cta { padding-top: 60px; padding-bottom: 60px; }
 }
+
+
+/* =====================================================================
+   A little more life (v9)
+   Everything below adds colour, depth and gentle motion on top of the
+   styles above. All motion is switched off for visitors who ask their
+   device for reduced motion.
+   ===================================================================== */
+
+::selection { background: var(--highlight); color: var(--ink); }
+
+/* The green pen gets a bit more say in the headline */
+.hero h1 span { color: var(--pen); }
+
+/* The loop motif, as a faint line running under the hero */
+.hero { position: relative; isolation: isolate; }
+.hero::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  left: 32px; right: 32px; bottom: 6px; height: 90px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 34' preserveAspectRatio='none'%3E%3Cpath d='M2 26 H110 C136 26 146 6 132 4 C118 2 118 26 148 26 H258' fill='none' stroke='%231E5B46' stroke-opacity='.16' stroke-width='3' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") no-repeat center / 100% 100%;
+}
+
+/* The translation example becomes a proof slip on the desk */
+.hero .proof {
+  background: var(--paper);
+  border: 1px solid var(--rule); border-left: 4px solid var(--pen); border-radius: 4px;
+  padding: 28px 32px;
+  box-shadow: 0 1px 2px rgba(31, 36, 33, .05), 0 22px 44px -18px rgba(30, 91, 70, .35);
+  transform: rotate(1deg);
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+.hero .proof:hover { transform: rotate(0deg) translateY(-3px); box-shadow: 0 1px 2px rgba(31, 36, 33, .05), 0 28px 52px -18px rgba(30, 91, 70, .45); }
+
+/* Pen strike and highlighter drawn as backgrounds, so they can be animated */
+.proof .literal s {
+  text-decoration: none;
+  background: linear-gradient(var(--pen), var(--pen)) no-repeat 0 58% / 100% 2px;
+}
+mark {
+  background: linear-gradient(var(--highlight), var(--highlight)) no-repeat 0 50% / 100% 76%;
+}
+@media (forced-colors: active) {
+  .proof .literal s { text-decoration: line-through; }
+}
+
+/* "Currently taking on new projects" gets a live green dot */
+.status { display: flex; align-items: center; gap: 10px; }
+.status::before {
+  content: ""; flex: none; width: 9px; height: 9px; border-radius: 50%;
+  background: #2FA36B; box-shadow: 0 0 0 0 rgba(47, 163, 107, .5);
+}
+
+/* Buttons lift a little, and the main ones point the way */
+.btn { transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease; }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 10px 20px -8px rgba(30, 91, 70, .6); }
+.btn:active { transform: translateY(0); box-shadow: none; }
+.actions .btn::after, .offer .btn::after, .cta .btn::after {
+  content: "→"; content: "→" / "";
+  display: inline-block; margin-left: .5em; transition: transform .18s ease;
+}
+.btn:hover::after { transform: translateX(4px); }
+
+/* A small loop under each section heading */
+.h2::after {
+  content: ""; display: block; width: 120px; height: 16px; margin-top: 14px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 34'%3E%3Cpath d='M4 26 H110 C136 26 146 6 132 4 C118 2 118 26 148 26 H256' fill='none' stroke='%231E5B46' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat left center / contain;
+}
+
+/* Why not AI: the offer card stands out */
+.offer {
+  border-top: 4px solid var(--pen);
+  box-shadow: 0 16px 34px -20px rgba(30, 91, 70, .4);
+}
+
+/* Services: a green rule lights up on hover */
+.services > div { border-top: 2px solid var(--rule); padding-top: 16px; transition: border-color .2s ease; }
+.services > div:hover { border-top-color: var(--pen); }
+
+/* How it works: numbers in pen-drawn circles */
+.steps li::before {
+  display: grid; place-items: center;
+  width: 54px; height: 54px; border-radius: 50%;
+  border: 2px solid var(--pen); background: var(--paper);
+  font-size: 1.6rem; margin-bottom: 16px;
+  transition: background-color .2s ease, color .2s ease, transform .2s ease;
+}
+.steps li:hover::before { background: var(--pen); color: #FFFFFF; transform: rotate(-8deg); }
+
+/* Testimonials: five stars and a green margin line */
+.quote { border-left: 3px solid var(--pen); padding-left: 24px; }
+.quote::before {
+  content: "★★★★★"; content: "★★★★★" / "";
+  display: block; color: #D9A400; letter-spacing: 3px; font-size: .95rem; margin-bottom: 6px;
+}
+
+/* About: the photo gets a highlighter-yellow offset and a slight tilt */
+.about img {
+  box-shadow: -14px 14px 0 var(--highlight);
+  transform: rotate(-2deg);
+  transition: transform .35s ease;
+}
+.about img:hover { transform: rotate(0deg); }
+
+/* Contact: the page ends on a bold green block */
+.band:has(> #contact) { background: var(--pen); position: relative; overflow: hidden; isolation: isolate; }
+.band:has(> #contact)::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  left: -5%; right: -5%; bottom: 8px; height: 140px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 34' preserveAspectRatio='none'%3E%3Cpath d='M2 26 H110 C136 26 146 6 132 4 C118 2 118 26 148 26 H258' fill='none' stroke='%23FFFFFF' stroke-opacity='.12' stroke-width='4' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") no-repeat center / 100% 100%;
+}
+.band:has(> #contact) h2 { color: #FFFFFF; }
+.band:has(> #contact) h2 span { color: var(--highlight); }
+.band:has(> #contact) p { color: rgba(255, 255, 255, .88); }
+.band:has(> #contact) .small { color: rgba(255, 255, 255, .78); }
+.band:has(> #contact) .email-text { color: #FFFFFF; }
+.band:has(> #contact) a:not(.btn) { color: #FFFFFF; }
+.band:has(> #contact) .btn { background: var(--highlight); color: var(--ink); }
+.band:has(> #contact) .btn:hover { background: #FFFFFF; color: var(--ink); box-shadow: 0 10px 22px -8px rgba(0, 0, 0, .45); }
+.band:has(> #contact) .btn:focus-visible { outline-color: var(--highlight); }
+
+/* ---------- Motion ---------- */
+@media (prefers-reduced-motion: no-preference) {
+
+  /* The loop in the logo draws itself on load, and again on hover */
+  .logo svg path { stroke-dasharray: 400; animation: loop-draw 1.4s .15s cubic-bezier(.6, 0, .2, 1) backwards; }
+  .logo:hover svg path { animation: loop-redraw 1s cubic-bezier(.6, 0, .2, 1); }
+
+  /* Hero text rises in, line by line */
+  .hero-text > * { animation: rise .7s cubic-bezier(.2, .7, .2, 1) backwards; }
+  .hero-text > :nth-child(2) { animation-delay: .08s; }
+  .hero-text > :nth-child(3) { animation-delay: .16s; }
+  .hero-text > :nth-child(4) { animation-delay: .24s; }
+
+  /* The proof slip lands, then the pen strikes and the highlighter sweeps */
+  .hero .proof { animation: slip-in .8s .25s cubic-bezier(.2, .7, .2, 1) backwards; }
+  .hero .proof .literal s { animation: strike .45s 1.1s ease-out backwards; }
+  .hero .proof mark { animation: highlight .6s 1.55s ease-out backwards; }
+
+  .status::before { animation: pulse 2.4s ease-out infinite; }
+}
+
+/* Sections fade up as they scroll into view (browsers that support it) */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .sec-body > *, .about .prose, .contact .prose, .example {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 40%;
+    }
+  }
+}
+
+@keyframes loop-draw   { from { stroke-dashoffset: 400; } to { stroke-dashoffset: 0; } }
+@keyframes loop-redraw { from { stroke-dashoffset: 400; } to { stroke-dashoffset: 0; } }
+@keyframes rise        { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+@keyframes slip-in     { from { opacity: 0; transform: translateY(28px) rotate(4deg); } to { opacity: 1; transform: rotate(1deg); } }
+@keyframes strike      { from { background-size: 0% 2px; } to { background-size: 100% 2px; } }
+@keyframes highlight   { from { background-size: 0% 76%; } to { background-size: 100% 76%; } }
+@keyframes pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(47, 163, 107, .5); }
+  70%  { box-shadow: 0 0 0 10px rgba(47, 163, 107, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(47, 163, 107, 0); }
+}
+
+/* Small-screen tweaks for the additions */
+@media (max-width: 600px) {
+  .hero::before { left: 20px; right: 20px; bottom: 6px; height: 64px; }
+  .hero .proof { padding: 22px 22px; transform: none; }
+  .about img { box-shadow: -10px 10px 0 var(--highlight); margin-left: 10px; }
+}
