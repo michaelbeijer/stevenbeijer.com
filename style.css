@@ -48,7 +48,8 @@ em, i { font-style: italic; }
   padding-top: 22px; padding-bottom: 22px;
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px;
 }
-.logo { text-decoration: none; color: var(--ink); display: flex; flex-direction: column; gap: 1px; }
+.logo { text-decoration: none; color: var(--ink); display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.logo svg { margin-top: 2px; }
 .logo:hover { color: var(--ink); }
 .logo-name { font-family: var(--serif); font-weight: 600; font-size: 1.5rem; line-height: 1; letter-spacing: -0.01em; }
 .logo svg path { stroke: var(--pen); }
