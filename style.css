@@ -368,3 +368,38 @@ mark {
   .hero .proof { padding: 22px 22px; transform: none; }
   .about img { box-shadow: -10px 10px 0 var(--highlight); margin-left: 10px; }
 }
+
+/* =====================================================================
+   Typewriter (v11), in the "Human in the loop" section.
+   Drawn and driven by typewriter.js; the figure stays empty without it.
+   ===================================================================== */
+.tw {
+  --tw-body: var(--pen); --tw-body-light: #2F7A5F; --tw-body-dark: var(--pen-dark);
+  --tw-paper: #FFFEFA; --tw-ink: var(--ink); --tw-hl: var(--highlight);
+  width: 100%; max-width: 480px; margin: 0;
+  display: grid; justify-items: center; gap: 4px;
+}
+.tw:empty { display: none; }
+.tw svg { width: 100%; height: auto; overflow: visible; }
+.tw-type { font-family: "Courier New", Courier, monospace; font-size: 15px; white-space: pre; }
+.tw-car { transition: transform 70ms linear; }
+.tw-pap { transition: transform 260ms ease; }
+.tw-key { transition: transform 60ms ease; }
+.tw-key.down { transform: translateY(3px); }
+.tw-bar { opacity: 0; }
+.tw-bar.on { opacity: 1; }
+.tw-hlr { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); transition: transform 420ms ease-out; }
+.tw-hlr.on { transform: scaleX(1); }
+.tw-ding { opacity: 0; font: italic 14px var(--serif); fill: var(--pen-dark); }
+.tw-ding.on { animation: tw-ding 900ms ease-out; }
+@keyframes tw-ding { 0% { opacity: 0; transform: translateY(4px); } 20% { opacity: 1; } 100% { opacity: 0; transform: translateY(-10px); } }
+.tw-again {
+  font-family: var(--sans); font-weight: 600; font-size: 1rem; line-height: 1.2; color: var(--pen);
+  background: none; border: 0; padding: 12px 8px; min-height: 44px; cursor: pointer;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
+  visibility: hidden;
+}
+.tw-again:hover { color: var(--pen-dark); text-decoration-thickness: 2px; }
+.tw-again:focus-visible { outline: 2px solid var(--pen); outline-offset: 3px; }
+.tw-again.show { visibility: visible; }
+@media (prefers-reduced-motion: reduce) { .tw-car, .tw-pap, .tw-key, .tw-hlr { transition: none; } }

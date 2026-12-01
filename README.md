@@ -9,6 +9,7 @@ Website for Steven A.J. Beijer – "in the loop translations". Plain HTML, no bu
 - `nl/index.html` – Dutch version of the homepage (links to the English Examples page); keep it in step with `index.html`
 - `sitemap.xml`, `robots.txt` – help search engines find all pages; add any new page to `sitemap.xml`
 - `style.css` – all styling, shared by both pages; colours are set once at the top
+- `typewriter.js` – draws and animates the typewriter in the “Human in the loop” section on both homepages; its idioms are listed near the top (`IDIOMS`), its styles are under “Typewriter” in `style.css`
 - `images/steven.jpg` – portrait in the About section
 - `favicon.svg` – browser-tab icon
 - `fonts/` – self-hosted Spectral (text) and Public Sans (menu, buttons, small labels), both under the SIL Open Font License; no Google Fonts requests
